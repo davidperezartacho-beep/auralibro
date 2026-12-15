@@ -1,0 +1,521 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Auralibro manual</title><style>
+@page { size: A4; margin: 18mm 16mm 20mm 16mm;
+  @bottom-center { content: counter(page) " / " counter(pages); color:#9aa0a6; font-size:9pt; } }
+* { box-sizing: border-box; }
+body { font-family: Georgia, 'DejaVu Serif', serif; font-size: 10.5pt; line-height: 1.55;
+       color:#232833; margin:0; }
+h1 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 26pt; color:#232833; margin:0 0 4mm;
+     border-bottom: 3px solid #f2c37b; padding-bottom:3mm; }
+h2 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 15pt; color:#5a4227; margin:9mm 0 3mm;
+     border-bottom:1px solid #e6d7bf; padding-bottom:1.5mm; page-break-after: avoid; }
+h3 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 12pt; color:#232833; margin:6mm 0 2mm;
+     page-break-after: avoid; }
+p { margin: 0 0 2.6mm; }
+ul, ol { margin: 0 0 3mm 5mm; padding:0; }
+li { margin-bottom: 1.4mm; }
+strong { color:#1b1f27; }
+a { color:#7a5a22; text-decoration:none; }
+table { border-collapse: collapse; width:100%; margin: 2mm 0 4mm; font-size:9.5pt;
+        font-family:'Segoe UI',Roboto,sans-serif; page-break-inside: avoid; }
+th { background:#f6f1e7; color:#5a4227; text-align:left; padding:2mm 2.5mm; border:1px solid #e6d7bf; }
+td { padding:1.8mm 2.5mm; border:1px solid #e6d7bf; vertical-align: top; }
+blockquote { margin: 3mm 0; padding: 2.5mm 4mm; background:#faf7f1; border-left: 3px solid #f2c37b;
+             font-size: 9.8pt; }
+hr { border:0; border-top:1px solid #e6d7bf; margin: 6mm 0; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size:9.5pt; background:#f6f1e7; padding:0 1mm; }
+h2, h3 { break-after: avoid; }
+.anexo .pantalla { border:1px solid #e6d7bf; border-radius:3mm; padding:5mm 6mm; margin:0 0 5mm;
+                   page-break-inside: avoid; background:#fffdf9; }
+.anexo .etiqueta { font-family:'Segoe UI',Roboto,sans-serif; font-size:8.5pt; letter-spacing:1.5px;
+                   color:#8a6a1f; font-weight:700; margin-bottom:1.5mm; }
+.anexo h3 { margin:0 0 3mm; font-size:14pt; }
+.anexo ul { margin-left:5mm; }
+</style></head><body><h1>Auralibro manual</h1>
+<p><em>A reader that reads your books aloud and an audiobook player. Everything on the phone: no account, no cloud, no ads.</em></p>
+<p>Manual version: 1.0 · December 2026 · matches Auralibro 10.2.x</p>
+<hr />
+<h2>Contents</h2>
+<ol>
+<li><a href="#s1">What Auralibro is</a></li>
+<li><a href="#s2">Getting started in five minutes</a></li>
+<li><a href="#s3">Adding books</a></li>
+<li><a href="#s4">The library</a></li>
+<li><a href="#s5">Reading a book aloud</a></li>
+<li><a href="#s6">Audiobooks</a></li>
+<li><a href="#s7">Voices</a></li>
+<li><a href="#s8">Backup</a></li>
+<li><a href="#s9">Menus and settings</a></li>
+<li><a href="#s10">Accessibility</a></li>
+<li><a href="#s11">Privacy: where your data goes</a></li>
+<li><a href="#s12">Common problems</a></li>
+<li><a href="#s13">What Auralibro does not do (yet)</a></li>
+</ol>
+<hr />
+<h2>App map: where everything is</h2>
+<table>
+<thead>
+<tr>
+<th>If you want to…</th>
+<th>Go to…</th>
+<th>There you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>See your books</td>
+<td><strong>Library</strong> (home screen)</td>
+<td>covers, progress, search and <strong>+</strong></td>
+</tr>
+<tr>
+<td>Read aloud</td>
+<td><strong>Reader</strong> (tap a book)</td>
+<td><strong>▶</strong> and the bottom toolbar</td>
+</tr>
+<tr>
+<td>Choose or download a voice</td>
+<td><strong>Menu → Voices</strong></td>
+<td>Phonon (76 MB) and Pau</td>
+</tr>
+<tr>
+<td>Listen to an audiobook</td>
+<td><strong>Menu → Audiobooks</strong></td>
+<td>its own library and player</td>
+</tr>
+<tr>
+<td>Save or restore everything</td>
+<td><strong>Menu → Backup</strong></td>
+<td>the ZIP</td>
+</tr>
+<tr>
+<td>Everything else</td>
+<td><strong>Menu</strong></td>
+<td>bookshelf, licences and <strong>Help</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>menu</strong> is the three-dot button in the top right corner.</p>
+<p>The normal path is <strong>Library → Reader</strong> (or <strong>Audiobooks → Player</strong>), and before the first reading you
+need to go through <strong>Voices</strong> once.</p>
+<p>Inside the app, <strong>Menu → Help</strong> opens the six-screen quick guide (the same one at the end of this
+manual), made for looking things up with the phone in your hand.</p>
+<hr />
+<h2 id="s1">1. What Auralibro is</h2>
+<p>Auralibro does two things:</p>
+<ul>
+<li><strong>Reads your books aloud</strong> (EPUB, PDF, MOBI, DOCX, RTF, FB2, TXT…) with a synthetic voice that sounds
+  natural.</li>
+<li><strong>Plays your audiobooks</strong> (MP3, M4B, OPUS…) with chapters, speed, bookmarks and a sleep timer.</li>
+</ul>
+<p>Everything happens <strong>on the phone</strong>. There is no account, nothing to upload to the internet, and no ads.
+Once the voice is downloaded and the book added, it works <strong>offline</strong>.</p>
+<p><strong>What you need</strong></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Android</td>
+<td>9 or later</td>
+</tr>
+<tr>
+<td>Free space</td>
+<td>about 200 MB (the voice takes 76 MB and is downloaded only once)</td>
+</tr>
+<tr>
+<td>Internet</td>
+<td>only for the first voice download and to add books from Drive or Internet Archive</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="s2">2. Getting started in five minutes</h2>
+<ol>
+<li><strong>Open Auralibro.</strong> The first time the library is empty and it tells you so.</li>
+<li><strong>Download a voice:</strong> menu → <strong>Voices</strong> → choose <strong>Phonon</strong> and tap <em>Download Phonon model · 76 MB</em>.
+   When it finishes, tap the voice you want to use (for example, a Peninsular Spanish one). It stays selected.</li>
+<li><strong>Add a book:</strong> go back to the library → <strong>+</strong> → <em>Import books</em> → choose a file.</li>
+<li><strong>Press play:</strong> tap the book in the library. In the reader, tap <strong>▶</strong>. It is already playing.</li>
+</ol>
+<blockquote>
+<p>If pressing ▶ says the voice is missing, step 2 has not finished. Go back to <strong>Voices</strong> and
+check that it shows as downloaded.</p>
+</blockquote>
+<hr />
+<h2 id="s3">3. Adding books</h2>
+<p>Tap <strong>+</strong> in the library. There are four ways:</p>
+<ul>
+<li><strong>Import books</strong> — the phone's file picker. You can select several at once.</li>
+<li><strong>Open from Drive</strong> — opens Google Drive's file picker directly.</li>
+<li><strong>Scan a page</strong> — takes a photo of a page (or of another reader's screen) and runs OCR on it to turn it
+  into text. Useful for paper books and scanned PDFs.</li>
+<li><strong>Network library</strong> — searches <strong>Internet Archive</strong> and downloads the text.</li>
+</ul>
+<p><strong>Formats it opens</strong></p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Formats</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Text books</td>
+<td><strong>EPUB</strong>, <strong>PDF</strong>, <strong>MOBI / AZW / AZW3</strong>, <strong>DOCX</strong>, <strong>RTF</strong>, <strong>FB2</strong>, <strong>Markdown (.md)</strong>, <strong>TXT</strong></td>
+</tr>
+<tr>
+<td>Audiobooks</td>
+<td><strong>M4B</strong>, <strong>M4A</strong>, <strong>MP3</strong>, <strong>OPUS</strong>, <strong>OGG</strong>, <strong>FLAC</strong>, <strong>WAV</strong>, <strong>AAC</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Limits and warnings</strong></p>
+<ul>
+<li>Text books are stored inside the app. A text file larger than <strong>32 MB</strong> is rejected (it is usually an
+  image-based PDF: open it with <em>Scan a page</em> or OCR).</li>
+<li>It does <strong>not</strong> open DRM-protected files (the ones from stores). Those cannot be read in any app other
+  than the store's own.</li>
+<li>A <strong>scanned</strong> PDF (one photo per page) has no text: Auralibro warns you and offers OCR.</li>
+<li>An <strong>audio</strong> file is not opened as a book: that is what the <strong>Audiobooks</strong> screen is for.</li>
+<li>The old <strong>.doc</strong> format is not supported: save it as <strong>.docx</strong>.</li>
+</ul>
+<hr />
+<h2 id="s4">4. The library</h2>
+<p>This is the home screen. Each book is a card with its cover, title and a progress bar.</p>
+<p><strong>At the top</strong></p>
+<ul>
+<li><strong>Search by title</strong> — type and the list filters itself.</li>
+<li><strong>Filters</strong> — <em>Books ▾</em> (all / favourites), <em>Format ▾</em>, and <strong>Sort by</strong> (recent, title…).</li>
+<li><strong>CONTINUE READING</strong> — the book you left halfway, one tap away.</li>
+</ul>
+<p><strong>Long-press a book</strong> to select it and:</p>
+<ul>
+<li><strong>Add to favourites</strong> (a ★ appears on the card).</li>
+<li><strong>Delete book</strong>, with confirmation. It is removed from the library, not from the phone.</li>
+<li><strong>Select all</strong> to delete several.</li>
+</ul>
+<p><strong>Menu</strong> — see <a href="#s9">§9</a>. From there you import books, make backups and set up the bookshelf.</p>
+<hr />
+<h2 id="s5">5. Reading a book aloud</h2>
+<p>When you open a book, the text appears full screen with a <strong>bottom bar</strong> of controls.
+The bar can be customised (see below).</p>
+<h3>5.1. Playing</h3>
+<ul>
+<li><strong>▶ / ❚❚</strong> — start or pause. When the book ends, ▶ starts again from the beginning.</li>
+<li><strong>−5 min · −10 s · +10 s · +5 min</strong> — jump back or forward in the text.</li>
+<li><strong>Speed</strong> — tap <strong>1x</strong> and choose between 0.5x and 3x. The change applies instantly, without cutting the audio.</li>
+<li><strong>Voices</strong> — change voice without leaving the book.</li>
+</ul>
+<h3>5.2. While it reads</h3>
+<p>The sentence being spoken is highlighted. You can tap a word to:</p>
+<ul>
+<li><strong>▶ Read from here</strong> — jump to that point and keep reading from there.</li>
+<li><strong>Dictionary</strong> — look up that word.</li>
+<li><strong>Copy word</strong>.</li>
+</ul>
+<p>And if you <strong>select</strong> a passage of text, the menu offers <em>Read from here</em> and <em>Dictionary</em>.</p>
+<h3>5.3. Tools in the bar</h3>
+<p>By default the bar has: <strong>Themes</strong>, <strong>Chapters</strong>, <strong>Bookmarks</strong>, <strong>Search</strong>, <strong>Font size</strong> and
+<strong>Timer</strong>. In <strong>Control options → Customise bar</strong> you choose which ones you want.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Themes</strong></td>
+<td>Dark, sepia, light or black.</td>
+</tr>
+<tr>
+<td><strong>Font size</strong></td>
+<td>Larger or smaller, without cutting the text.</td>
+</tr>
+<tr>
+<td><strong>Chapters</strong></td>
+<td>Jump to the chapter you want (if the book has them).</td>
+</tr>
+<tr>
+<td><strong>Bookmarks</strong></td>
+<td>Save the current point with a comment and come back to it whenever you like.</td>
+</tr>
+<tr>
+<td><strong>Search in the book</strong></td>
+<td>Find a word or phrase and jump to it.</td>
+</tr>
+<tr>
+<td><strong>Timer</strong></td>
+<td>Pause reading after a set number of minutes (see 5.5).</td>
+</tr>
+</tbody>
+</table>
+<h3>5.4. Control options</h3>
+<p>In <strong>Menu → Control options</strong> (or from the bar menu):</p>
+<ul>
+<li><strong>Voice quality</strong> — more steps sound slightly better, but take longer to generate.</li>
+<li><strong>Pause between sentences</strong> — how much silence there is between one sentence and the next.</li>
+<li><strong>Voice equaliser</strong> — bass and treble to your taste.</li>
+<li><strong>Keep screen on</strong> — to read without the screen turning off.</li>
+<li><strong>Character voices</strong> — assign a different voice to each character in the book; dialogue is read
+  with that voice. If the chosen voice is not from the same engine as the narrator, the narrator's voice
+  is used.</li>
+<li><strong>Customise bar</strong> — which buttons appear at the bottom.</li>
+<li><strong>Diagnostics</strong> — technical reading data (for reporting a fault).</li>
+</ul>
+<h3>5.5. Timer</h3>
+<p><strong>Timer</strong> pauses reading after the number of minutes you choose. The reader warns you with
+“Will pause in …” and when the time comes it stays paused. Useful for falling asleep while listening.</p>
+<h3>5.6. Exporting the audio</h3>
+<p>In the reader's menu: <strong>Export audio</strong>, in two formats:</p>
+<ul>
+<li><strong>MP3</strong> — smaller, for the car or for sharing.</li>
+<li><strong>WAV</strong> — lossless, larger.</li>
+</ul>
+<p>You can export <strong>the whole book</strong> or <strong>from here to the end</strong>. The file is saved on the phone
+and you can then share it.</p>
+<hr />
+<h2 id="s6">6. Audiobooks</h2>
+<p>Menu → <strong>Audiobooks</strong>. This is a separate screen with its own library and player.</p>
+<h3>6.1. Adding audiobooks</h3>
+<p>Tap <strong>+</strong> and choose:</p>
+<ul>
+<li><strong>Import files (copied into the app)</strong> — choose one or several MP3/M4B files. They are stored inside the app.</li>
+<li><strong>Add a phone folder (without copying)</strong> — point to a folder and the app reads it from there, without
+  duplicating the files. If you move that folder, the audiobook can no longer be found.</li>
+</ul>
+<p>If an audiobook has <strong>several files</strong>, they are imported together and treated as tracks of the same book.
+M4B files with chapters show their chapters.</p>
+<h3>6.2. The player</h3>
+<ul>
+<li><strong>▶ / ⏸</strong> — play or pause.</li>
+<li><strong>⏪ / ⏩</strong> and <strong>⏮ chapter / chapter ⏭</strong> — move through the audio or chapters.</li>
+<li><strong>Speed</strong> — from 0.5x to 3.5x. <em>Long-press</em> the speed for finer adjustment.</li>
+<li><strong>Chapters</strong> — list of chapters or tracks.</li>
+<li><strong>Sleep timer</strong> — see 6.3.</li>
+<li><strong>Bookmarks</strong> — see 6.4.</li>
+<li><strong>Book notes</strong> — characters, notes, “where I stopped”.</li>
+<li><strong>Skip silences</strong> — shortens long pauses in the audio (Android 12 or later).</li>
+<li><strong>Equaliser</strong> — adjust the sound.</li>
+</ul>
+<h3>6.3. Sleep timer</h3>
+<ul>
+<li><strong>Minutes</strong> — 5, 15, 30, 45, 60 or whatever you want.</li>
+<li><strong>At the end of the chapter</strong> — finishes the chapter and stops. The most convenient option for sleeping.</li>
+<li><strong>At a set time</strong> — stops at the time you choose.</li>
+</ul>
+<p>In addition, <strong>Pause if you don't move</strong>: if the phone does not move for the chosen time, it pauses; and
+once paused, <strong>shake the phone</strong> to resume. Very useful in bed.</p>
+<h3>6.4. Bookmarks</h3>
+<p>Tap <strong>Bookmarks</strong> and you will see the list, <strong>most recent at the top</strong> (the last part of the book
+appears first). Each bookmark:</p>
+<ul>
+<li><strong>Go to bookmark</strong> — jump to that point.</li>
+<li><strong>Edit comment</strong> — add a note (“the shipwreck chapter starts here”).</li>
+<li><strong>Delete bookmark</strong>.</li>
+</ul>
+<p>At the very top is <strong>+ Bookmark at hh:mm:ss</strong>, which saves the exact point you are at.
+At the bottom, <strong>Delete all bookmarks</strong>.</p>
+<h3>6.5. Listening on another device</h3>
+<p>In the player's menu, <strong>Open audio on another device</strong> starts a small server on the
+phone and shows an address. Open that address from a Chromecast, a TV or a computer
+<strong>on the same network</strong>. The server only lives while the app is open.</p>
+<blockquote>
+<p>This is the way to listen on the TV today. The built-in Chromecast button is not there yet.</p>
+</blockquote>
+<hr />
+<h2 id="s7">7. Voices</h2>
+<p>Menu → <strong>Voices</strong>.</p>
+<ul>
+<li><strong>Phonon</strong> — the main engine: <strong>25 voices</strong> (13 Castilian Spanish and 12 Mexican Spanish).
+  You have to download the model once: <strong>76 MB</strong>. After that it works without internet.</li>
+<li><strong>Pau</strong> — Catalan.</li>
+<li>New voices are added on request: if you miss one, write to <strong>auralibro@proton.me</strong>.</li>
+</ul>
+<p>Tap a voice to use it. The chosen voice is saved and used in all books.</p>
+<blockquote>
+<p><strong>Note for anyone trying the test build:</strong> that build also shows legacy voices from other engines
+(Supertonic, Kokoro, Piper). The published version will only include the Phonon and Pau voices
+described here.</p>
+</blockquote>
+<hr />
+<h2 id="s8">8. Backup</h2>
+<p>Menu → <strong>Backup</strong>.</p>
+<h3>8.1. What it includes</h3>
+<ul>
+<li>Your imported <strong>books</strong> (text and covers) and the reader settings.</li>
+<li>The <strong>audiobook list</strong> with its progress, bookmarks, notes and speed.</li>
+<li>The <strong>folders</strong> you chose in the library for folder-based books.</li>
+</ul>
+<h3>8.2. What it does NOT include</h3>
+<ul>
+<li>The original <strong>audio files</strong> (too large).</li>
+<li>The downloaded <strong>voice models</strong>.</li>
+</ul>
+<p>When restoring on another phone you will have to copy the audiobooks again and download the voices.</p>
+<h3>8.3. Saving and restoring</h3>
+<ul>
+<li><strong>Export to Downloads</strong> — puts the ZIP in the Downloads folder.</li>
+<li><strong>Export to Drive or somewhere else…</strong> — you choose where (Drive, a folder, a USB drive…).</li>
+<li><strong>Import content</strong> — choose a backup ZIP and confirm. It warns you that <strong>it will replace</strong> what
+  you have.</li>
+</ul>
+<blockquote>
+<p>The app <strong>stores nothing on the internet</strong>. If you uninstall or clear the data without a backup, everything is lost.</p>
+</blockquote>
+<hr />
+<h2 id="s9">9. Menus and settings</h2>
+<p><strong>Library menu</strong></p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Audiobooks</td>
+<td>Opens the audiobook library.</td>
+</tr>
+<tr>
+<td>Voices</td>
+<td>Choose and download voices.</td>
+</tr>
+<tr>
+<td>Import books</td>
+<td>File picker.</td>
+</tr>
+<tr>
+<td>Open from Drive</td>
+<td>Google Drive picker.</td>
+</tr>
+<tr>
+<td>Scan a page</td>
+<td>Photo + OCR → text.</td>
+</tr>
+<tr>
+<td>Rebuild covers</td>
+<td>Regenerates missing covers.</td>
+</tr>
+<tr>
+<td>Select all</td>
+<td>Multi-select for deleting.</td>
+</tr>
+<tr>
+<td>Backup</td>
+<td>Export / import / what it includes.</td>
+</tr>
+<tr>
+<td>Bookshelf</td>
+<td>Books by shelf and library background.</td>
+</tr>
+<tr>
+<td>Icon menus</td>
+<td>Switches the text menu for an icon menu (or back).</td>
+</tr>
+<tr>
+<td>Kokoro diagnostics</td>
+<td>Technical engine log (tests only).</td>
+</tr>
+<tr>
+<td>Crash report</td>
+<td>If the app closed by itself, lets you send the report.</td>
+</tr>
+<tr>
+<td>Licences and credits</td>
+<td>Voice authors, licences and app version.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="s10">10. Accessibility</h2>
+<ul>
+<li><strong>TalkBack</strong>: the reader and library buttons have descriptions, so they can be used with the screen reader.</li>
+<li><strong>Font size</strong>: the reader text can grow up to 1.5× without clipping or overlapping.</li>
+<li><strong>Contrast</strong>: the <strong>Black</strong> and <strong>Light</strong> themes have the highest contrast.</li>
+</ul>
+<hr />
+<h2 id="s11">11. Privacy: where your data goes</h2>
+<ul>
+<li><strong>No accounts and no sign-up.</strong></li>
+<li><strong>Nothing is uploaded</strong> to any server: books, progress, bookmarks and notes live on the phone.</li>
+<li><strong>No ads</strong> and no trackers.</li>
+<li>The app <strong>does not ask for contacts, location or microphone permission</strong>.</li>
+<li>It only goes online if you ask it to: downloading a voice, opening a book from Drive, searching Internet
+  Archive or opening audio on another device on your network.</li>
+</ul>
+<p>Full policy: <a href="https://davidperezartacho-beep.github.io/auralibro/privacy.html">https://davidperezartacho-beep.github.io/auralibro/privacy.html</a></p>
+<hr />
+<h2 id="s12">12. Common problems</h2>
+<p><strong>I press play and there is no sound, or it says the voice is missing.</strong>
+Almost always no voice has been downloaded. Go to <strong>Voices</strong>, choose one and tap <em>Download</em>. It is 76 MB,
+one time only.</p>
+<p><strong>Everything got deleted.</strong>
+The app stores nothing on the internet. If you had a backup (<strong>Backup</strong>), import it: books, progress,
+bookmarks and notes come back. The audio files have to be copied again.</p>
+<p><strong>A PDF keeps loading or appears blank.</strong>
+It is usually a scanned PDF (page photos, no text). Use <strong>Scan a page</strong>, or run OCR on it.</p>
+<p><strong>The audiobook stops by itself.</strong>
+Check the <strong>sleep timer</strong> and <strong>Pause if you don't move</strong>: either of them may be stopping it.</p>
+<p><strong>I want to listen on the TV.</strong>
+Today that is done with <strong>Open audio on another device</strong> (see 6.5). The built-in Chromecast button is not there yet.</p>
+<p><strong>I want to change voice, but I only see one.</strong>
+In <strong>Voices</strong>, check that the model is downloaded and tap another voice in the list.</p>
+<p><strong>How do I know which version I have?</strong>
+Menu → <strong>Licences and credits</strong>: the version is shown there.</p>
+<hr />
+<h2 id="s13">13. What Auralibro does not do (yet)</h2>
+<ul>
+<li>It does not open <strong>DRM</strong> books.</li>
+<li>It has no <strong>sync between devices</strong> (each phone goes its own way; that is what the backup is for).</li>
+<li>It has no <strong>built-in Chromecast</strong> (but it has the local server from 6.5).</li>
+<li>It does not include <strong>voice cloning</strong> in this version.</li>
+<li>It does not play <strong>DRM audiobooks</strong> (Audible, etc.).</li>
+</ul>
+<hr />
+<p><em>Support: <strong>auralibro@proton.me</strong> · Web: <a href="https://davidperezartacho-beep.github.io/auralibro/">https://davidperezartacho-beep.github.io/auralibro/</a></em></p>
+<hr>
+<section class="anexo"><h2>Appendix · The 6-screen quick guide</h2>
+<p>These are the six screens the app shows in <em>Menu → Help</em>. The text lives in <code>ayuda/en.md</code>.</p>
+<div class="pantalla">
+<div class="etiqueta">WHERE YOU ARE</div>
+<h3>1 · Your library</h3>
+<p>The home screen. Here are your books with their cover and how far you&#x27;ve got.</p>
+<ul><li><strong>+</strong> adds a book: from the phone, from Drive, a photo of a page or from Internet Archive.</li><li><strong>Menu</strong> brings together voices, audiobooks, backup and settings.</li><li><strong>Long-press</strong> a book to mark it as a favourite or delete it.</li><li>At the top: <strong>search by title</strong> and filter by format or favourites.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">BEFORE READING, JUST ONCE</div>
+<h3>2 · The voice</h3>
+<p>Menu <strong>Menu → Voices</strong>.</p>
+<ul><li>Download the <strong>Phonon · 76 MB</strong> model. It is the only download: after that it works <strong>without internet</strong>.</li><li>Tap a voice to use it. There are <strong>25 in Spanish</strong> (13 from Spain and 12 from Mexico) and <strong>Pau</strong> in Catalan.</li><li>Without a downloaded voice the reader cannot make a sound: it is the most common warning.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">READ ALOUD</div>
+<h3>3 · The reader</h3>
+<p>You open a book and the text appears with a bar of buttons at the bottom.</p>
+<ul><li><strong>▶ / ❚❚</strong> starts and pauses. <strong>−10 s · +10 s · −5 min · +5 min</strong> jump in the text.</li><li>The bar: <strong>speed</strong>, <strong>themes</strong>, <strong>chapters</strong>, <strong>bookmarks</strong>, <strong>search</strong>, <strong>font size</strong> and <strong>timer</strong>.</li><li><strong>Tap a word</strong> for the dictionary or for “Read from here”.</li><li>The sentence being spoken is <strong>highlighted</strong>.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">ANOTHER LIBRARY</div>
+<h3>4 · Audiobooks</h3>
+<p>Menu <strong>Menu → Audiobooks</strong>. Your DRM-free MP3 and M4B files go here.</p>
+<ul><li><strong>+</strong> imports files (they are copied into the app) or a <strong>phone folder</strong> (not copied).</li><li>In the player: <strong>chapters</strong>, <strong>speed</strong> (long-press for fine adjustment) and <strong>skip silences</strong>.</li><li><strong>zzz</strong> is the sleep timer; <strong>⚑</strong> the bookmarks, <strong>most recent at the top</strong>.</li><li>“Pause if you don&#x27;t move”: once paused, <strong>shake the phone</strong> to resume.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">SO YOU DON&#x27;T LOSE ANYTHING</div>
+<h3>5 · Your backup</h3>
+<p>Menu <strong>Menu → Backup</strong>.</p>
+<ul><li><strong>Export</strong> creates a ZIP in Downloads or wherever you choose (Drive, USB…).</li><li>It includes <strong>books, progress, bookmarks and notes</strong>.</li><li>It does <strong>not</strong> include audio files or voices: those have to be copied again.</li><li>If you change phones: install the app, <strong>import the ZIP</strong> and download the voices.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">THE MOST COMMON</div>
+<h3>6 · If something goes wrong</h3>
+<ul><li><strong>No sound</strong> → almost always the voice is missing: <strong>Menu → Voices → Download</strong>.</li><li><strong>A PDF appears blank</strong> → it is a scan without text: use <strong>Scan a page</strong>.</li><li><strong>It stops by itself</strong> → check the timer or “Pause if you don&#x27;t move”.</li><li><strong>Questions?</strong> Write to <strong>auralibro@proton.me</strong> (a person answers).</li></ul>
+</div>
+</section></body></html>

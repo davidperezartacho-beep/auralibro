@@ -1,0 +1,521 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manual d&#x27;Auralibro</title><style>
+@page { size: A4; margin: 18mm 16mm 20mm 16mm;
+  @bottom-center { content: counter(page) " / " counter(pages); color:#9aa0a6; font-size:9pt; } }
+* { box-sizing: border-box; }
+body { font-family: Georgia, 'DejaVu Serif', serif; font-size: 10.5pt; line-height: 1.55;
+       color:#232833; margin:0; }
+h1 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 26pt; color:#232833; margin:0 0 4mm;
+     border-bottom: 3px solid #f2c37b; padding-bottom:3mm; }
+h2 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 15pt; color:#5a4227; margin:9mm 0 3mm;
+     border-bottom:1px solid #e6d7bf; padding-bottom:1.5mm; page-break-after: avoid; }
+h3 { font-family:'Segoe UI',Roboto,sans-serif; font-size: 12pt; color:#232833; margin:6mm 0 2mm;
+     page-break-after: avoid; }
+p { margin: 0 0 2.6mm; }
+ul, ol { margin: 0 0 3mm 5mm; padding:0; }
+li { margin-bottom: 1.4mm; }
+strong { color:#1b1f27; }
+a { color:#7a5a22; text-decoration:none; }
+table { border-collapse: collapse; width:100%; margin: 2mm 0 4mm; font-size:9.5pt;
+        font-family:'Segoe UI',Roboto,sans-serif; page-break-inside: avoid; }
+th { background:#f6f1e7; color:#5a4227; text-align:left; padding:2mm 2.5mm; border:1px solid #e6d7bf; }
+td { padding:1.8mm 2.5mm; border:1px solid #e6d7bf; vertical-align: top; }
+blockquote { margin: 3mm 0; padding: 2.5mm 4mm; background:#faf7f1; border-left: 3px solid #f2c37b;
+             font-size: 9.8pt; }
+hr { border:0; border-top:1px solid #e6d7bf; margin: 6mm 0; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size:9.5pt; background:#f6f1e7; padding:0 1mm; }
+h2, h3 { break-after: avoid; }
+.anexo .pantalla { border:1px solid #e6d7bf; border-radius:3mm; padding:5mm 6mm; margin:0 0 5mm;
+                   page-break-inside: avoid; background:#fffdf9; }
+.anexo .etiqueta { font-family:'Segoe UI',Roboto,sans-serif; font-size:8.5pt; letter-spacing:1.5px;
+                   color:#8a6a1f; font-weight:700; margin-bottom:1.5mm; }
+.anexo h3 { margin:0 0 3mm; font-size:14pt; }
+.anexo ul { margin-left:5mm; }
+</style></head><body><h1>Manual d'Auralibro</h1>
+<p><em>Lector de llibres en veu alta i reproductor d'audiollibres. Tot al telèfon: sense compte, sense núvol i sense anuncis.</em></p>
+<p>Versió del manual: 1.0 · desembre de 2026 · correspon a Auralibro 10.2.x</p>
+<hr />
+<h2>Índex</h2>
+<ol>
+<li><a href="#s1">Què és Auralibro</a></li>
+<li><a href="#s2">Primers passos en cinc minuts</a></li>
+<li><a href="#s3">Afegir llibres</a></li>
+<li><a href="#s4">La biblioteca</a></li>
+<li><a href="#s5">Llegir un llibre en veu alta</a></li>
+<li><a href="#s6">Audiollibres</a></li>
+<li><a href="#s7">Les veus</a></li>
+<li><a href="#s8">Còpia de seguretat</a></li>
+<li><a href="#s9">Menús i ajustos</a></li>
+<li><a href="#s10">Accessibilitat</a></li>
+<li><a href="#s11">Privadesa: on van les teves dades</a></li>
+<li><a href="#s12">Problemes freqüents</a></li>
+<li><a href="#s13">Què no fa Auralibro (encara)</a></li>
+</ol>
+<hr />
+<h2>Mapa de l'aplicació: on hi ha cada cosa</h2>
+<table>
+<thead>
+<tr>
+<th>Si vols…</th>
+<th>Ves a…</th>
+<th>I allà trobes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Veure els teus llibres</td>
+<td><strong>Biblioteca</strong> (pantalla d'inici)</td>
+<td>portades, progrés, cercador i <strong>+</strong></td>
+</tr>
+<tr>
+<td>Llegir en veu alta</td>
+<td><strong>Lector</strong> (toca un llibre)</td>
+<td><strong>▶</strong> i la barra de botons de baix</td>
+</tr>
+<tr>
+<td>Triar o baixar la veu</td>
+<td><strong>Menú → Veus</strong></td>
+<td>Phonon (76 MB) i Pau</td>
+</tr>
+<tr>
+<td>Escoltar un audiollibre</td>
+<td><strong>Menú → Audiollibres</strong></td>
+<td>la seva pròpia biblioteca i reproductor</td>
+</tr>
+<tr>
+<td>Guardar o restaurar-ho tot</td>
+<td><strong>Menú → Còpia de seguretat</strong></td>
+<td>el ZIP</td>
+</tr>
+<tr>
+<td>Tota la resta</td>
+<td><strong>Menú</strong></td>
+<td>prestatgeria, llicències i <strong>Ajuda</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El <strong>menú</strong> és el botó de tres punts de dalt a la dreta.</p>
+<p>La ruta normal és <strong>Biblioteca → Lector</strong> (o <strong>Audiollibres → Reproductor</strong>), i abans de la primera
+lectura cal passar una vegada per <strong>Veus</strong>.</p>
+<p>Dins de la mateixa aplicació, <strong>Menú → Ajuda</strong> obre la guia ràpida de sis pantalles (la mateixa que hi ha
+al final d'aquest manual), pensada per consultar amb el mòbil a la mà.</p>
+<hr />
+<h2 id="s1">1. Què és Auralibro</h2>
+<p>Auralibro fa dues coses:</p>
+<ul>
+<li><strong>Llegeix en veu alta</strong> els teus llibres (EPUB, PDF, MOBI, DOCX, RTF, FB2, TXT…) amb una veu sintètica
+  que sona natural.</li>
+<li><strong>Reprodueix els teus audiollibres</strong> (MP3, M4B, OPUS…) amb capítols, velocitat, marcadors i temporitzador.</li>
+</ul>
+<p>Tot passa <strong>dins del telèfon</strong>. No hi ha compte, no cal pujar res a internet i no hi ha anuncis.
+Un cop baixada la veu i afegit el llibre, funciona <strong>sense connexió</strong>.</p>
+<p><strong>Què necessites</strong></p>
+<table>
+<thead>
+<tr>
+<th>Cosa</th>
+<th>Detall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Android</td>
+<td>9 o posterior</td>
+</tr>
+<tr>
+<td>Espai lliure</td>
+<td>uns 200 MB (la veu ocupa 76 MB i es baixa una sola vegada)</td>
+</tr>
+<tr>
+<td>Internet</td>
+<td>només per a la primera baixada de la veu i per afegir llibres des de Drive o Internet Archive</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="s2">2. Primers passos en cinc minuts</h2>
+<ol>
+<li><strong>Obre Auralibro.</strong> La primera vegada la biblioteca és buida i t'ho diu.</li>
+<li><strong>Baixa una veu:</strong> menú → <strong>Veus</strong> → tria <strong>Phonon</strong> i prem <em>Baixar model Phonon · 76 MB</em>.
+   Quan acabi, toca la veu que vulguis fer servir (per exemple, una de castellana). Queda seleccionada.</li>
+<li><strong>Afegeix un llibre:</strong> torna a la biblioteca → <strong>+</strong> → <em>Importar llibres</em> → tria un fitxer.</li>
+<li><strong>Dóna-li al play:</strong> toca el llibre a la biblioteca. Al lector, prem <strong>▶</strong>. Ja està sonant.</li>
+</ol>
+<blockquote>
+<p>Si en prémer ▶ et diu que falta la veu, és que el pas 2 no ha acabat. Torna a <strong>Veus</strong> i
+comprova que hi apareix com a baixada.</p>
+</blockquote>
+<hr />
+<h2 id="s3">3. Afegir llibres</h2>
+<p>Prem <strong>+</strong> a la biblioteca. Tens quatre camins:</p>
+<ul>
+<li><strong>Importar llibres</strong> — el selector de fitxers del telèfon. Pots triar-ne uns quants alhora.</li>
+<li><strong>Obrir des de Drive</strong> — obre directament el selector de Google Drive.</li>
+<li><strong>Escaneja una pàgina</strong> — fa una foto a una pàgina (o a la pantalla d'un altre lector) i la passa per OCR
+  per convertir-la en text. Útil per a llibres de paper i per a PDF escanejats.</li>
+<li><strong>Biblioteca de xarxa</strong> — cerca a <strong>Internet Archive</strong> i baixa el text.</li>
+</ul>
+<p><strong>Formats que obre</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tipus</th>
+<th>Formats</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Llibres de text</td>
+<td><strong>EPUB</strong>, <strong>PDF</strong>, <strong>MOBI / AZW / AZW3</strong>, <strong>DOCX</strong>, <strong>RTF</strong>, <strong>FB2</strong>, <strong>Markdown (.md)</strong>, <strong>TXT</strong></td>
+</tr>
+<tr>
+<td>Audiollibres</td>
+<td><strong>M4B</strong>, <strong>M4A</strong>, <strong>MP3</strong>, <strong>OPUS</strong>, <strong>OGG</strong>, <strong>FLAC</strong>, <strong>WAV</strong>, <strong>AAC</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Límits i avisos</strong></p>
+<ul>
+<li>Els llibres de text es guarden dins de l'aplicació. Un fitxer de text de més de <strong>32 MB</strong> es rebutja
+  (sovint és un PDF d'imatges: obre'l amb <em>Escaneja una pàgina</em> o amb OCR).</li>
+<li><strong>No</strong> obre fitxers amb DRM (els de les botigues). Aquests no es poden llegir en cap aplicació que no
+  sigui la seva.</li>
+<li>Un PDF <strong>escanejat</strong> (una foto per pàgina) no té text: Auralibro t'avisa i t'ofereix OCR.</li>
+<li>Un fitxer d'<strong>àudio</strong> no s'obre com a llibre: per a això hi ha la pantalla <strong>Audiollibres</strong>.</li>
+<li>El format antic <strong>.doc</strong> no està suportat: guarda'l com a <strong>.docx</strong>.</li>
+</ul>
+<hr />
+<h2 id="s4">4. La biblioteca</h2>
+<p>És la pantalla d'inici. Cada llibre és una targeta amb la portada, el títol i una barra de progrés.</p>
+<p><strong>A dalt</strong></p>
+<ul>
+<li><strong>Cercar per títol</strong> — escriu i la llista es filtra.</li>
+<li><strong>Filtres</strong> — <em>Llibres ▾</em> (tots / preferits), <em>Format ▾</em>, i <strong>Ordena per</strong> (recents, títol…).</li>
+<li><strong>CONTINUA LLEGINT</strong> — el llibre que vas deixar a mitges, per tornar-hi amb un toc.</li>
+</ul>
+<p><strong>Mantén premut un llibre</strong> per seleccionar-lo i:</p>
+<ul>
+<li><strong>Afegir a preferits</strong> (apareix una ★ a la targeta).</li>
+<li><strong>Esborrar llibre</strong>, amb confirmació. S'esborra de la biblioteca, no del telèfon.</li>
+<li><strong>Seleccionar-ho tot</strong> per esborrar-ne diversos.</li>
+</ul>
+<p><strong>Menú</strong> — vegeu <a href="#s9">§9</a>. Des d'allà s'importen llibres, es fan còpies de seguretat i s'ajusta la prestatgeria.</p>
+<hr />
+<h2 id="s5">5. Llegir un llibre en veu alta</h2>
+<p>En obrir un llibre apareix el text a pantalla completa i una <strong>barra inferior</strong> amb els controls.
+La barra es pot personalitzar (vegeu més avall).</p>
+<h3>5.1. Reproduir</h3>
+<ul>
+<li><strong>▶ / ❚❚</strong> — començar o pausar. En acabar el llibre, ▶ torna a començar des del principi.</li>
+<li><strong>−5 min · −10 s · +10 s · +5 min</strong> — saltar enrere o endavant dins del text.</li>
+<li><strong>Velocitat</strong> — toca <strong>1x</strong> i tria entre 0,5x i 3x. El canvi s'aplica a l'instant, sense tallar l'àudio.</li>
+<li><strong>Veus</strong> — canvia de veu sense sortir del llibre.</li>
+</ul>
+<h3>5.2. Mentre llegeix</h3>
+<p>La frase que sona es ressalta. Pots tocar un mot per a:</p>
+<ul>
+<li><strong>▶ Llegeix des d'aquí</strong> — salta a aquell punt i continua llegint des d'allà.</li>
+<li><strong>Diccionari</strong> — cerca aquell mot.</li>
+<li><strong>Copia el mot</strong>.</li>
+</ul>
+<p>I si <strong>selecciones</strong> un tros de text, el menú ofereix <em>Llegeix des d'aquí</em> i <em>Diccionari</em>.</p>
+<h3>5.3. Eines de la barra</h3>
+<p>Per defecte la barra porta: <strong>Temes</strong>, <strong>Capítols</strong>, <strong>Marcadors</strong>, <strong>Cercar</strong>, <strong>Mida de lletra</strong> i
+<strong>Temporitzador</strong>. A <strong>Opcions de control → Personalitza la barra</strong> tries quins vols.</p>
+<table>
+<thead>
+<tr>
+<th>Eina</th>
+<th>Per a què serveix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Temes</strong></td>
+<td>Fosc, sèpia, clar o negre.</td>
+</tr>
+<tr>
+<td><strong>Mida de lletra</strong></td>
+<td>Més gran o més petita, sense tallar el text.</td>
+</tr>
+<tr>
+<td><strong>Capítols</strong></td>
+<td>Salta al capítol que vulguis (si el llibre els porta).</td>
+</tr>
+<tr>
+<td><strong>Marcadors</strong></td>
+<td>Guarda el punt actual amb un comentari i torna-hi quan vulguis.</td>
+</tr>
+<tr>
+<td><strong>Cercar al llibre</strong></td>
+<td>Troba un mot o una frase i salta-hi.</td>
+</tr>
+<tr>
+<td><strong>Temporitzador</strong></td>
+<td>Pausa la lectura passats uns minuts (vegeu 5.5).</td>
+</tr>
+</tbody>
+</table>
+<h3>5.4. Opcions de control</h3>
+<p>A <strong>Menú → Opcions de control</strong> (o des del menú de la barra):</p>
+<ul>
+<li><strong>Qualitat de veu</strong> — més passos sonen una mica millor, però triguen més a generar-se.</li>
+<li><strong>Pausa entre frases</strong> — quant de silenci queda entre una frase i la següent.</li>
+<li><strong>Equalitzador de veu</strong> — greus i aguts al teu gust.</li>
+<li><strong>Mantén la pantalla encesa</strong> — per llegir sense que s'apagui.</li>
+<li><strong>Veus per personatge</strong> — assigna una veu diferent a cada personatge del llibre; els diàlegs es llegeixen
+  amb aquella veu. Si la veu triada no és del mateix motor que el narrador, s'usa la del narrador.</li>
+<li><strong>Personalitza la barra</strong> — quins botons apareixen a baix.</li>
+<li><strong>Diagnòstic</strong> — dades tècniques de la lectura (per informar d'un error).</li>
+</ul>
+<h3>5.5. Temporitzador</h3>
+<p><strong>Temporitzador</strong> posa en pausa la lectura quan passen els minuts que triïs. El lector t'avisa amb
+«Es pausarà en …» i, quan arriba, es queda en pausa. Serveix per adormir-se escoltant.</p>
+<h3>5.6. Exportar l'àudio</h3>
+<p>Al menú del lector: <strong>Exportar àudio</strong>, amb dos formats:</p>
+<ul>
+<li><strong>MP3</strong> — més petit, per portar al cotxe o compartir.</li>
+<li><strong>WAV</strong> — sense pèrdua, més pesat.</li>
+</ul>
+<p>Pots exportar <strong>tot el llibre</strong> o <strong>des d'aquí fins al final</strong>. El fitxer es guarda al telèfon
+i després el pots compartir.</p>
+<hr />
+<h2 id="s6">6. Audiollibres</h2>
+<p>Menú → <strong>Audiollibres</strong>. És una pantalla a part, amb la seva pròpia biblioteca i el seu propi reproductor.</p>
+<h3>6.1. Afegir audiollibres</h3>
+<p>Prem <strong>+</strong> i tria:</p>
+<ul>
+<li><strong>Importar fitxers (es copien a l'aplicació)</strong> — tria un o diversos MP3/M4B. Es guarden dins de l'aplicació.</li>
+<li><strong>Afegir carpeta del telèfon (sense copiar)</strong> — apunta a una carpeta i l'aplicació la llegeix d'allà, sense
+  duplicar els fitxers. Si mous aquella carpeta, l'audiollibre deixa de trobar-se.</li>
+</ul>
+<p>Si un audiollibre té <strong>diversos fitxers</strong>, s'importen junts i es tracten com a pistes del mateix llibre.
+Els M4B amb capítols mostren els seus capítols.</p>
+<h3>6.2. El reproductor</h3>
+<ul>
+<li><strong>▶ / ⏸</strong> — reproduir o pausar.</li>
+<li><strong>⏪ / ⏩</strong> i <strong>⏮ capítol / capítol ⏭</strong> — moure't per l'àudio o pels capítols.</li>
+<li><strong>Velocitat</strong> — de 0,5x a 3,5x. <em>Mantén premuda</em> la velocitat per a un ajust més fi.</li>
+<li><strong>Capítols</strong> — llista de capítols o pistes.</li>
+<li><strong>Temporitzador de son</strong> — vegeu 6.3.</li>
+<li><strong>Marcadors</strong> — vegeu 6.4.</li>
+<li><strong>Notes del llibre</strong> — personatges, notes, «on em vaig quedar».</li>
+<li><strong>Saltar silencis</strong> — escurça les pauses llargues de l'àudio (Android 12 o superior).</li>
+<li><strong>Equalitzador</strong> — ajusta el so.</li>
+</ul>
+<h3>6.3. Temporitzador de son</h3>
+<ul>
+<li><strong>Minuts</strong> — 5, 15, 30, 45, 60 o els que vulguis.</li>
+<li><strong>Al final del capítol</strong> — acaba el capítol i es para. És l'opció més còmoda per dormir.</li>
+<li><strong>A una hora concreta</strong> — es para a l'hora que diguis.</li>
+</ul>
+<p>A més, <strong>Pausa si no et mous</strong>: si el telèfon no es mou en el temps triat, posa en pausa; i en
+posar-se en pausa, <strong>agita el telèfon</strong> per reprendre. Molt útil al llit.</p>
+<h3>6.4. Marcadors</h3>
+<p>Prem <strong>Marcadors</strong> i veuràs la llista, <strong>amb el més recent a dalt</strong> (l'últim tram del llibre
+apareix primer). Cada marcador:</p>
+<ul>
+<li><strong>Anar al marcador</strong> — salta a aquell punt.</li>
+<li><strong>Editar el comentari</strong> — posa-li una nota («aquí comença el capítol del naufragi»).</li>
+<li><strong>Esborrar marcador</strong>.</li>
+</ul>
+<p>A dalt de tot hi ha <strong>+ Marcador a hh:mm:ss</strong>, que guarda el punt exacte on ets.
+A baix, <strong>Esborrar tots els marcadors</strong>.</p>
+<h3>6.5. Escoltar en un altre aparell</h3>
+<p>Al menú del reproductor, <strong>Obrir àudio en un altre aparell</strong> aixeca un petit servidor al
+telèfon i mostra una adreça. Aquella adreça s'obre des d'un Chromecast, un televisor o un
+ordinador <strong>a la mateixa xarxa</strong>. El servidor només viu mentre l'aplicació és oberta.</p>
+<blockquote>
+<p>És la via que hi ha avui per escoltar a la tele. El botó de Chromecast integrat encara no hi és.</p>
+</blockquote>
+<hr />
+<h2 id="s7">7. Les veus</h2>
+<p>Menú → <strong>Veus</strong>.</p>
+<ul>
+<li><strong>Phonon</strong> — el motor principal: <strong>25 veus</strong> (13 de castellà d'Espanya i 12 d'espanyol de Mèxic).
+  Cal baixar el model una vegada: <strong>76 MB</strong>. Després funciona sense internet.</li>
+<li><strong>Pau</strong> — català.</li>
+<li>Les veus noves s'afegeixen per demanda: si en trobes a faltar una, escriu a <strong>auralibro@proton.me</strong>.</li>
+</ul>
+<p>Toca una veu per fer-la servir. La veu triada es guarda i s'usa en tots els llibres.</p>
+<blockquote>
+<p><strong>Nota per a qui estigui provant la versió de prova:</strong> aquella build mostra a més veus heretades
+d'altres motors (Supertonic, Kokoro, Piper). La versió que es publiqui portarà només les veus
+Phonon i Pau que es descriuen aquí.</p>
+</blockquote>
+<hr />
+<h2 id="s8">8. Còpia de seguretat</h2>
+<p>Menú → <strong>Còpia de seguretat</strong>.</p>
+<h3>8.1. Què inclou</h3>
+<ul>
+<li>Els teus <strong>llibres</strong> importats (text i portades) i els ajustos del lector.</li>
+<li>La <strong>llista d'audiollibres</strong> amb el progrés, els marcadors, les notes i la velocitat.</li>
+<li>Les <strong>carpetes</strong> que hagis triat de la biblioteca per carpeta.</li>
+</ul>
+<h3>8.2. Què NO inclou</h3>
+<ul>
+<li>Els <strong>fitxers d'àudio</strong> originals (pesen massa).</li>
+<li>Els <strong>models de veu</strong> baixats.</li>
+</ul>
+<p>En restaurar en un altre telèfon hauràs de tornar a copiar els audiollibres i baixar les veus.</p>
+<h3>8.3. Guardar i restaurar</h3>
+<ul>
+<li><strong>Exportar a Baixades</strong> — deixa el ZIP a la carpeta Baixades.</li>
+<li><strong>Exportar a Drive o un altre lloc…</strong> — tria tu on (Drive, una carpeta, un USB…).</li>
+<li><strong>Importar contingut</strong> — tria un ZIP de còpia i confirma. T'avisa que <strong>es reemplaçarà</strong> el
+  que tinguis.</li>
+</ul>
+<blockquote>
+<p>L'aplicació <strong>no guarda res a internet</strong>. Si desinstal·les o esborres les dades sense còpia, es perd tot.</p>
+</blockquote>
+<hr />
+<h2 id="s9">9. Menús i ajustos</h2>
+<p><strong>Menú de la biblioteca</strong></p>
+<table>
+<thead>
+<tr>
+<th>Opció</th>
+<th>Què fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Audiollibres</td>
+<td>Obre la biblioteca d'audiollibres.</td>
+</tr>
+<tr>
+<td>Veus</td>
+<td>Triar i baixar veus.</td>
+</tr>
+<tr>
+<td>Importar llibres</td>
+<td>Selector de fitxers.</td>
+</tr>
+<tr>
+<td>Obrir des de Drive</td>
+<td>Selector de Google Drive.</td>
+</tr>
+<tr>
+<td>Escaneja una pàgina</td>
+<td>Foto + OCR → text.</td>
+</tr>
+<tr>
+<td>Reconstruir portades</td>
+<td>Torna a generar les portades que faltin.</td>
+</tr>
+<tr>
+<td>Seleccionar-ho tot</td>
+<td>Selecció múltiple per esborrar.</td>
+</tr>
+<tr>
+<td>Còpia de seguretat</td>
+<td>Exportar / importar / què inclou.</td>
+</tr>
+<tr>
+<td>Prestatgeria</td>
+<td>Llibres per prestatge i fons de la biblioteca.</td>
+</tr>
+<tr>
+<td>Menús amb icones</td>
+<td>Canvia el menú de text per un amb icones (o al revés).</td>
+</tr>
+<tr>
+<td>Diagnòstic Kokoro</td>
+<td>Registre tècnic del motor (només per a proves).</td>
+</tr>
+<tr>
+<td>Informe de fallades</td>
+<td>Si l'aplicació es va tancar sola, permet enviar l'informe.</td>
+</tr>
+<tr>
+<td>Llicències i crèdits</td>
+<td>Autors de les veus, llicències i versió de l'aplicació.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="s10">10. Accessibilitat</h2>
+<ul>
+<li><strong>TalkBack</strong>: els botons del lector i de la biblioteca tenen descripció, així que es poden usar
+  amb el lector de pantalla.</li>
+<li><strong>Mida de lletra</strong>: el text del lector pot créixer fins a 1,5× sense talls ni solapaments.</li>
+<li><strong>Contrast</strong>: el tema <strong>Negre</strong> i el <strong>Clar</strong> són els de més contrast.</li>
+</ul>
+<hr />
+<h2 id="s11">11. Privadesa: on van les teves dades</h2>
+<ul>
+<li><strong>No hi ha comptes ni registre.</strong></li>
+<li><strong>No es puja res</strong> a cap servidor: llibres, progrés, marcadors i notes viuen al telèfon.</li>
+<li><strong>No hi ha anuncis</strong> ni rastrejadors.</li>
+<li>L'aplicació <strong>no demana permís de contactes, ubicació ni micròfon</strong>.</li>
+<li>Només surt a internet si ho demanes tu: baixar una veu, obrir un llibre de Drive, cercar a Internet
+  Archive o obrir l'àudio en un altre aparell de la teva xarxa.</li>
+</ul>
+<p>Política completa: <a href="https://davidperezartacho-beep.github.io/auralibro/privacy.html">https://davidperezartacho-beep.github.io/auralibro/privacy.html</a></p>
+<hr />
+<h2 id="s12">12. Problemes freqüents</h2>
+<p><strong>Li dono al play i no sona, o diu que falta la veu.</strong>
+Gairebé sempre és que no hi ha veu baixada. Ves a <strong>Veus</strong>, tria'n una i prem <em>Baixar</em>. Són 76 MB,
+una sola vegada.</p>
+<p><strong>Se m'ha esborrat tot.</strong>
+L'aplicació no guarda res a internet. Si tenies còpia (<strong>Còpia de seguretat</strong>), importa-la: tornen llibres,
+progrés, marcadors i notes. Els àudios s'han de tornar a copiar.</p>
+<p><strong>Un PDF es queda carregant o surt en blanc.</strong>
+Sovint és un PDF escanejat (fotos de pàgines, sense text). Fes servir <strong>Escaneja una pàgina</strong>, o passa'l per OCR.</p>
+<p><strong>L'audiollibre es para sol.</strong>
+Mira el <strong>temporitzador de son</strong> i <strong>Pausa si no et mous</strong>: qualsevol dels dos pot estar-lo parant.</p>
+<p><strong>Vull escoltar-ho a la tele.</strong>
+Avui es fa amb <strong>Obrir àudio en un altre aparell</strong> (vegeu 6.5). El botó de Chromecast integrat encara no hi és.</p>
+<p><strong>Vull canviar de veu, però només en veig una.</strong>
+A <strong>Veus</strong>, comprova que el model és baixat i toca una altra veu de la llista.</p>
+<p><strong>Com sé quina versió tinc?</strong>
+Menú → <strong>Llicències i crèdits</strong>: allà apareix la versió.</p>
+<hr />
+<h2 id="s13">13. Què no fa Auralibro (encara)</h2>
+<ul>
+<li>No obre llibres amb <strong>DRM</strong>.</li>
+<li>No té <strong>sincronització entre dispositius</strong> (cada telèfon va pel seu compte; per a això hi ha la còpia).</li>
+<li>No té <strong>Chromecast integrat</strong> (sí el servidor local de 6.5).</li>
+<li>No inclou <strong>clonatge de veu</strong> en aquesta versió.</li>
+<li>No reprodueix <strong>audiollibres amb DRM</strong> (Audible, etc.).</li>
+</ul>
+<hr />
+<p><em>Suport: <strong>auralibro@proton.me</strong> · Web: <a href="https://davidperezartacho-beep.github.io/auralibro/">https://davidperezartacho-beep.github.io/auralibro/</a></em></p>
+<hr>
+<section class="anexo"><h2>Annex · La guia de 6 pantalles</h2>
+<p>Aquestes són les sis pantalles que l'aplicació mostra a <em>Menú → Ajuda</em>. El text viu a <code>ayuda/ca.md</code>.</p>
+<div class="pantalla">
+<div class="etiqueta">ON ETS</div>
+<h3>1 · La teva biblioteca</h3>
+<p>La pantalla d&#x27;inici. Aquí hi ha els teus llibres amb la portada i per on vas.</p>
+<ul><li><strong>+</strong> afegeix un llibre: del telèfon, de Drive, una foto d&#x27;una pàgina o d&#x27;Internet Archive.</li><li><strong>Menú</strong> aplega veus, audiollibres, còpia de seguretat i ajustos.</li><li><strong>Mantén premut</strong> un llibre per marcar-lo com a preferit o esborrar-lo.</li><li>A dalt: <strong>cercar per títol</strong> i filtrar per format o preferits.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">ABANS DE LLEGIR, UNA SOLA VEGADA</div>
+<h3>2 · La veu</h3>
+<p>Menú <strong>Menú → Veus</strong>.</p>
+<ul><li>Baixa el model <strong>Phonon · 76 MB</strong>. És l&#x27;única descàrrega: després funciona <strong>sense internet</strong>.</li><li>Toca una veu per fer-la servir. N&#x27;hi ha <strong>25 en castellà</strong> (13 d&#x27;Espanya i 12 de Mèxic) i <strong>Pau</strong> en català.</li><li>Sense veu baixada el lector no pot sonar: és l&#x27;avís més repetit.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">LLEGIR EN VEU ALTA</div>
+<h3>3 · El lector</h3>
+<p>Obres un llibre i apareix el text amb una barra de botons a baix.</p>
+<ul><li><strong>▶ / ❚❚</strong> comença i pausa. <strong>−10 s · +10 s · −5 min · +5 min</strong> salten en el text.</li><li>La barra: <strong>velocitat</strong>, <strong>temes</strong>, <strong>capítols</strong>, <strong>marcadors</strong>, <strong>cercar</strong>, <strong>mida de lletra</strong> i <strong>temporitzador</strong>.</li><li><strong>Toca un mot</strong> per al diccionari o per a «Llegeix des d&#x27;aquí».</li><li>La frase que sona queda <strong>ressaltada</strong>.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">UNA ALTRA BIBLIOTECA</div>
+<h3>4 · Audiollibres</h3>
+<p>Menú <strong>Menú → Audiollibres</strong>. Aquí van els teus MP3 i M4B sense DRM.</p>
+<ul><li><strong>+</strong> importa fitxers (es copien a l&#x27;app) o una <strong>carpeta del telèfon</strong> (no es copia).</li><li>Al reproductor: <strong>capítols</strong>, <strong>velocitat</strong> (mantén premuda per a un ajust fi) i <strong>saltar silencis</strong>.</li><li><strong>zzz</strong> és el temporitzador de son; <strong>⚑</strong> els marcadors, amb el <strong>més recent a dalt</strong>.</li><li>«Pausar si no et mous»: en parar-se, <strong>agita el telèfon</strong> per reprendre.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">PER NO PERDRE RES</div>
+<h3>5 · La teva còpia</h3>
+<p>Menú <strong>Menú → Còpia de seguretat</strong>.</p>
+<ul><li><strong>Exportar</strong> crea un ZIP a Baixades o on triïs (Drive, USB…).</li><li>Inclou <strong>llibres, progrés, marcadors i notes</strong>.</li><li><strong>No</strong> inclou els àudios ni les veus: aquests s&#x27;han de tornar a copiar.</li><li>Si canvies de telèfon: instal·la l&#x27;app, <strong>importa el ZIP</strong> i baixa les veus.</li></ul>
+</div>
+<div class="pantalla">
+<div class="etiqueta">EL MÉS FREQÜENT</div>
+<h3>6 · Si alguna cosa no va</h3>
+<ul><li><strong>No sona</strong> → gairebé sempre falta la veu: <strong>Menú → Veus → Baixar</strong>.</li><li><strong>Un PDF surt en blanc</strong> → és un escaneig sense text: fes servir <strong>Escaneja una pàgina</strong>.</li><li><strong>S&#x27;atura sol</strong> → mira el temporitzador o «Pausar si no et mous».</li><li><strong>Dubtes?</strong> Escriu a <strong>auralibro@proton.me</strong> (respon una persona).</li></ul>
+</div>
+</section></body></html>
