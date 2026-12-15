@@ -17,7 +17,7 @@
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
   --color-paper: oklch(17.4% 0.007 78); --color-paper-2: oklch(21.2% 0.01 67); --color-paper-3: oklch(24.8% 0.014 67);
   --color-ink: oklch(93.3% 0.018 81); --color-ink-2: oklch(85.1% 0.024 82); --color-muted: oklch(69.9% 0.027 75);
-  --color-rule: oklch(32.3% 0.019 70);
+  --color-rule: oklch(32.3% 0.019 70); --color-app-bg: oklch(20.7% 0.008 75);
   --color-accent: oklch(84.3% 0.105 77); --color-accent-ink: oklch(22.4% 0.018 70); --color-focus: oklch(87.3% 0.097 81);
   --font-display: "Fraunces", ui-serif, Georgia, serif; --font-body: "Inter", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
   --display-weight: 600;
