@@ -51,6 +51,8 @@
 .pair > :first-child { grid-column: span 7; }
 .pair > :last-child { grid-column: span 5; }
 .pair .shot { height: clamp(280px, 29vw, 420px); aspect-ratio: auto; }
+.pair .shot[data-slot="voices"] { background: var(--color-app-bg); }
+.pair .shot[data-slot="voices"] img { object-fit: contain; }
 
 .statement { background: var(--color-paper-2); padding-block: var(--section-gap); }
 .statement h2 { font-size: var(--text-display); }
@@ -144,7 +146,7 @@
       <div class="pair">
         <figure class="shot-wrap">
           <div class="shot" data-slot="voices" data-kind="product" data-alt="Lista de voces neuronales de Auralibro">
-            <img src="img/voices.webp" width="900" height="500" alt="Lista de voces neuronales en castellano de Auralibro" loading="lazy">
+            <img src="img/voices.webp" width="900" height="528" alt="Lista de voces neuronales en castellano de Auralibro" loading="lazy">
           </div>
           <figcaption class="cap">25 voces neuronales en castellano, trece de España y doce de México, y Pau en catalán. Descarga solo las que uses.</figcaption>
         </figure>
